@@ -1114,3 +1114,78 @@ html[data-theme="bhutan-light"] .btn.primary:focus-visible{color:#fffaf0!importa
 @media(prefers-reduced-motion:reduce){
   .mode-panel:not([hidden]),.mode-status-link,.field-quick-grid>a{animation:none!important;transition:none!important}
 }
+
+
+/* Digital Postcards · Organic Timeline Scrapbook */
+.postcards-timeline{position:relative;padding:4px 0 10px}
+.postcards-timeline:not(.is-empty)::before{content:"";position:absolute;left:5px;top:46px;bottom:70px;width:1px;background:linear-gradient(180deg,var(--accent-border),var(--line))}
+.postcard-day{position:relative;display:grid;grid-template-columns:185px minmax(0,1fr);gap:36px;padding:34px 0 54px;animation:trip-panel-enter .48s cubic-bezier(.2,.7,.2,1) both}
+.postcard-day-rail{position:relative;min-width:0;padding:2px 0 0 30px}
+.postcard-date-node{position:absolute;left:0;top:8px;width:12px;height:12px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 6px var(--accent-soft),0 0 18px var(--accent-soft)}
+.postcard-day-date{display:block;margin:0;color:var(--accent);font:500 1rem 'DM Mono',monospace;letter-spacing:.1em;text-transform:uppercase}
+.postcard-day-route{margin:9px 0 0;color:var(--muted);font:500 .61rem 'DM Mono',monospace;letter-spacing:.065em;line-height:1.7;text-transform:uppercase}
+.postcard-day-content{position:relative;min-width:0}
+.postcard-connector{position:absolute;left:-215px;top:8px;width:220px;height:44px;overflow:visible;pointer-events:none;opacity:.62}
+.postcard-connector path{fill:none;stroke:var(--accent-border);stroke-width:1;stroke-linecap:round}
+.postcard-cluster{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;align-items:start}
+.postcard-item{min-width:0;animation:trip-row-enter .42s cubic-bezier(.2,.7,.2,1) both}
+.postcard-item:nth-child(2){animation-delay:.05s}.postcard-item:nth-child(3){animation-delay:.1s}.postcard-item:nth-child(4){animation-delay:.15s}.postcard-item:nth-child(5){animation-delay:.2s}
+.postcard-item:nth-child(3n+2){margin-top:22px}.postcard-item:nth-child(3n){margin-top:42px}
+.postcard-photo-card{position:relative;display:block;width:100%;padding:10px 10px 16px;text-align:left;color:var(--text);background:linear-gradient(145deg,var(--card),var(--card2));border:1px solid var(--line);border-radius:5px;cursor:zoom-in;box-shadow:0 16px 40px rgba(0,0,0,.32);transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
+.postcard-photo-card::before,.postcard-photo-card::after{content:"";position:absolute;width:0;height:0;pointer-events:none;z-index:1}
+.postcard-photo-card::before{top:0;left:0;border-top:10px solid var(--accent-soft);border-right:10px solid transparent}
+.postcard-photo-card::after{right:0;bottom:0;border-bottom:10px solid var(--line);border-left:10px solid transparent}
+.postcard-item:nth-child(4n+1) .postcard-photo-card{transform:rotate(-1.4deg)}.postcard-item:nth-child(4n+2) .postcard-photo-card{transform:rotate(1.1deg)}.postcard-item:nth-child(4n+3) .postcard-photo-card{transform:rotate(-.6deg)}.postcard-item:nth-child(4n) .postcard-photo-card{transform:rotate(.8deg)}
+.postcard-item .postcard-photo-card:hover,.postcard-item .postcard-photo-card:focus-visible{transform:translateY(-4px) rotate(0deg);border-color:var(--accent-border);box-shadow:0 14px 30px var(--accent-soft);outline:none}
+.postcard-photo-frame{display:block;width:100%;aspect-ratio:4/3;overflow:hidden;border-radius:3px;background:var(--layer)}
+.postcard-photo-card.is-portrait .postcard-photo-frame{aspect-ratio:3/4}
+.postcard-photo-frame img{display:block;width:100%;height:100%;object-fit:cover;border-radius:3px}
+.postcard-photo-frame img.is-broken{object-fit:contain;padding:24px;color:var(--muted)}
+.postcard-photo-meta{display:flex;justify-content:space-between;gap:8px;align-items:center;margin:13px 1px 7px;color:var(--muted);font:500 .55rem 'DM Mono',monospace;letter-spacing:.075em;text-transform:uppercase}
+.postcard-photo-meta span:first-child{color:var(--accent);overflow-wrap:anywhere}
+.postcard-caption{display:block;margin:0 1px;color:var(--text);font:400 .96rem/1.45 Georgia,"Times New Roman",serif}
+.field-note{position:relative;min-height:145px;padding:25px 16px 18px;background:var(--layer);border:1px solid var(--line);border-radius:4px;box-shadow:0 10px 22px rgba(0,0,0,.16);color:var(--heading-muted);transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
+.field-note::before{content:"";position:absolute;top:-6px;left:50%;width:44px;height:12px;transform:translateX(-50%) rotate(-2deg);background:var(--accent-soft);border:1px solid var(--accent-border);opacity:.88}
+.postcard-item:nth-child(odd) .field-note{transform:rotate(2deg)}.postcard-item:nth-child(even) .field-note{transform:rotate(-2deg)}
+.field-note-stamp{margin:0 0 12px;color:var(--accent);font:500 .55rem 'DM Mono',monospace;letter-spacing:.1em;text-transform:uppercase}
+.field-note p{margin:0;color:var(--heading-muted);font:400 .88rem/1.55 Georgia,"Times New Roman",serif;white-space:pre-wrap;overflow-wrap:anywhere}
+.field-note:hover{transform:translateY(-3px) rotate(0deg);border-color:var(--accent-border);box-shadow:0 14px 28px var(--accent-soft)}
+html[data-theme="bhutan-light"] .postcard-photo-card{box-shadow:0 12px 28px rgba(37,48,38,.1)}
+html[data-theme="bhutan-light"] .postcard-photo-card:hover,html[data-theme="bhutan-light"] .postcard-photo-card:focus-visible{box-shadow:0 14px 30px rgba(37,48,38,.13)}
+html[data-theme="bhutan-light"] .field-note{box-shadow:0 8px 20px rgba(37,48,38,.08)}
+.postcards-empty{margin:38px 0 20px;padding:65px 28px;border:1px dashed var(--accent-border)}
+.postcards-empty .eyebrow{margin-bottom:8px}.postcards-empty p{max-width:560px}.postcards-error{border-style:solid}
+.postcard-lightbox{position:fixed;inset:0;z-index:200;display:grid;place-items:center;padding:24px;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+.postcard-lightbox[hidden]{display:none}
+.lightbox-stage{position:relative;display:flex;flex-direction:column;align-items:center;gap:13px;width:100%;max-width:1180px;max-height:calc(100vh - 48px);padding:12px}
+.lightbox-image{display:block;max-width:min(92vw,1100px);max-height:76vh;width:auto;height:auto;object-fit:contain;border-radius:5px;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.24)}
+.lightbox-close,.lightbox-arrow{display:grid;place-items:center;width:42px;height:42px;padding:0;color:var(--text);background:var(--card);border:1px solid var(--line);border-radius:50%;cursor:pointer;transition:transform .2s ease,border-color .2s ease,background .2s ease}
+.lightbox-close{position:absolute;top:0;right:0;font:400 1.55rem/1 Manrope,system-ui,sans-serif}
+.lightbox-arrow{position:fixed;top:50%;z-index:2;transform:translateY(-50%);font-size:1.45rem}
+.lightbox-prev{left:clamp(12px,3vw,42px)}.lightbox-next{right:clamp(12px,3vw,42px)}
+.lightbox-close:hover,.lightbox-arrow:hover{border-color:var(--accent-border);background:var(--layer)}.lightbox-arrow:disabled{opacity:.35;cursor:default}
+.lightbox-meta{display:flex;flex-wrap:wrap;justify-content:center;gap:9px;color:var(--accent);font:500 .61rem 'DM Mono',monospace;letter-spacing:.1em;text-transform:uppercase;text-align:center}
+.lightbox-caption{max-width:760px;margin:0;color:var(--text);font:400 1rem/1.5 Georgia,"Times New Roman",serif;text-align:center}
+.lightbox-counter{color:var(--muted);font:500 .57rem 'DM Mono',monospace;letter-spacing:.12em}
+.postcard-lightbox button:focus-visible{outline:2px solid var(--accent);outline-offset:4px}body.postcard-lightbox-open{overflow:hidden}
+@media(max-width:1050px){
+ .postcard-day{grid-template-columns:145px minmax(0,1fr);gap:28px}.postcard-connector{left:-173px;width:178px}
+ .postcard-cluster{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .postcard-item:nth-child(3n+2),.postcard-item:nth-child(3n){margin-top:0}.postcard-item:nth-child(odd){margin-top:20px}
+}
+@media(max-width:700px){
+ .postcards-timeline:not(.is-empty)::before{display:none}
+ .postcard-day{display:block;margin-left:26px;padding:28px 0 38px 26px;border-left:1px solid var(--line)}
+ .postcard-day-rail{padding:0;margin:0 0 17px}.postcard-date-node{left:-33px;top:5px}
+ .postcard-day-date{font-size:.94rem}.postcard-day-route{margin-top:6px}.postcard-day-content{width:100%}
+ .postcard-connector{display:none}.postcard-cluster{grid-template-columns:minmax(0,1fr);gap:18px}
+ .postcard-item:nth-child(n){margin-top:0;transform:none}
+ .postcard-item:nth-child(n) .postcard-photo-card,.postcard-item:nth-child(n) .field-note{transform:none}
+ .postcard-photo-card:hover,.postcard-photo-card:focus-visible,.field-note:hover{transform:none}
+ .lightbox-stage{padding:38px 0 8px}.lightbox-image{max-width:92vw;max-height:72vh}
+ .lightbox-arrow{top:auto;bottom:18px;transform:none}.lightbox-close{top:0;right:0}.lightbox-counter{margin-bottom:48px}
+}
+@media(prefers-reduced-motion:reduce){
+ .postcards-timeline *,.postcards-timeline *::before,.postcards-timeline *::after,.postcard-lightbox,.postcard-lightbox *,.postcard-lightbox *::before,.postcard-lightbox *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+ .postcard-item:nth-child(n) .postcard-photo-card,.postcard-item:nth-child(n) .field-note,.postcard-photo-card:hover,.postcard-photo-card:focus-visible,.field-note:hover{transform:none!important}
+}
