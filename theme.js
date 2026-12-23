@@ -13,6 +13,7 @@ const navHTML = [
   '<details class="nav-group"><summary aria-expanded="false">Journey <span aria-hidden="true">⌄</span></summary><div class="nav-menu"><a href="itinerary.html">Itinerary<small>Day by day</small></a><a href="route.html">Route &amp; map<small>Places and road links</small></a></div></details>',
   '<details class="nav-group"><summary aria-expanded="false">Essentials <span aria-hidden="true">⌄</span></summary><div class="nav-menu"><a href="budget.html">Budget<small>Known costs</small></a><a href="stays.html">Stays<small>Where we sleep</small></a><a href="permits.html">Entry<small>Border notes</small></a><a href="packing.html">Packing<small>What to carry</small></a><a href="food.html">Food<small>Things to taste</small></a></div></details>',
   '<details class="nav-group"><summary aria-expanded="false">Fieldwork <span aria-hidden="true">⌄</span></summary><div class="nav-menu"><a href="gear.html">Gear desk<small>Kit and backups</small></a><a href="film.html">The film<small>Shots and reels</small></a><a href="journal.html">Trip journal<small>Notes and memories</small></a></div></details>',
+  '<a href="postcards.html">Digital Postcards</a>',
   '</div><div class="nav-actions">',
   '<a class="journal-shortcut" href="journal.html">Journal ↗</a>',
   '<button id="themeToggle" class="theme-toggle" type="button" aria-label="Switch to light mode" aria-pressed="false" title="Switch to light mode"><span id="themeToggleIcon" aria-hidden="true">☼</span></button>',
